@@ -1,0 +1,628 @@
+{
+ "generatedAt": "2026-12-02T01:19:04Z",
+ "sources": [
+  "bridgestone"
+ ],
+ "events": [
+  {
+   "id": "feed-bri-122eed43fd",
+   "cal": "ent",
+   "title": "Trans-Siberian Orchestra",
+   "start": "2026-12-02",
+   "end": "2026-12-02",
+   "venue": "Bridgestone Arena",
+   "type": "music",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-ae2ef5d3a4",
+   "cal": "ent",
+   "title": "Predators vs Blackhawks",
+   "start": "2026-12-03",
+   "end": "2026-12-03",
+   "venue": "Bridgestone Arena",
+   "type": "hockey",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-1134e5aec6",
+   "cal": "ent",
+   "title": "Los Tigres Del Norte: Los Tigres Del Mundo",
+   "start": "2026-12-04",
+   "end": "2026-12-04",
+   "venue": "Bridgestone Arena",
+   "type": "music",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-a2191f0a58",
+   "cal": "ent",
+   "title": "Predators vs Blue Jackets",
+   "start": "2026-12-05",
+   "end": "2026-12-05",
+   "venue": "Bridgestone Arena",
+   "type": "hockey",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-576a621ab8",
+   "cal": "ent",
+   "title": "Bad Boy Mowers Series: Men's College Basketball Doubleheader",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "venue": "Bridgestone Arena",
+   "type": "",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-d2fc464638",
+   "cal": "ent",
+   "title": "Pentatonix",
+   "start": "2026-12-09",
+   "end": "2026-12-09",
+   "venue": "Bridgestone Arena",
+   "type": "music",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-7f27b49cd5",
+   "cal": "ent",
+   "title": "Leanne Morgan",
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "venue": "Bridgestone Arena",
+   "type": "music",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-499ad090cf",
+   "cal": "ent",
+   "title": "Tommee Profitt: The Birth of a King",
+   "start": "2026-12-12",
+   "end": "2026-12-13",
+   "venue": "Bridgestone Arena",
+   "type": "music",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-9d8062ddf8",
+   "cal": "ent",
+   "title": "Predators vs Kraken",
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "venue": "Bridgestone Arena",
+   "type": "hockey",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-da3e9c9353",
+   "cal": "ent",
+   "title": "107.5 The River's Jingle Ball",
+   "start": "2026-12-17",
+   "end": "2026-12-17",
+   "venue": "Bridgestone Arena",
+   "type": "music",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-124096df00",
+   "cal": "ent",
+   "title": "Bad Boy Mowers Series: Women's College Basketball Doubleheader",
+   "start": "2026-12-18",
+   "end": "2026-12-18",
+   "venue": "Bridgestone Arena",
+   "type": "",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-b9bcc7521d",
+   "cal": "ent",
+   "title": "Bad Boy Mowers Series: Auburn vs Wisconsin (basketball)",
+   "start": "2026-12-19",
+   "end": "2026-12-19",
+   "venue": "Bridgestone Arena",
+   "type": "",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-9191cb6b6e",
+   "cal": "ent",
+   "title": "Sprouts Farmers Market espnW Invitational",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "venue": "Bridgestone Arena",
+   "type": "",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-7d083716bc",
+   "cal": "ent",
+   "title": "Predators vs Jets",
+   "start": "2026-12-22",
+   "end": "2026-12-22",
+   "venue": "Bridgestone Arena",
+   "type": "hockey",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-691abdd58f",
+   "cal": "ent",
+   "title": "Predators vs Red Wings",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "venue": "Bridgestone Arena",
+   "type": "hockey",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-58e5ff6a4e",
+   "cal": "ent",
+   "title": "WWE Holiday Live Tour",
+   "start": "2026-12-29",
+   "end": "2026-12-29",
+   "venue": "Bridgestone Arena",
+   "type": "",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-38d9eaf904",
+   "cal": "ent",
+   "title": "Predators vs Panthers",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "venue": "Bridgestone Arena",
+   "type": "hockey",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-dc4279b2eb",
+   "cal": "ent",
+   "title": "Predators vs Oilers",
+   "start": "2027-01-05",
+   "end": "2027-01-05",
+   "venue": "Bridgestone Arena",
+   "type": "hockey",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-db8ef4754c",
+   "cal": "ent",
+   "title": "Monster Jam",
+   "start": "2027-01-09",
+   "end": "2027-01-10",
+   "venue": "Bridgestone Arena",
+   "type": "",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-f264b154d4",
+   "cal": "ent",
+   "title": "Predators vs Flyers",
+   "start": "2027-01-12",
+   "end": "2027-01-12",
+   "venue": "Bridgestone Arena",
+   "type": "hockey",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-9c4ca6eb91",
+   "cal": "ent",
+   "title": "Predators vs Canadiens",
+   "start": "2027-01-14",
+   "end": "2027-01-14",
+   "venue": "Bridgestone Arena",
+   "type": "hockey",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-362bd46f8d",
+   "cal": "ent",
+   "title": "PWHL Takeover Tour: Seattle Torrent at Vegas Vanguards",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "venue": "Bridgestone Arena",
+   "type": "",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-27f9cf1744",
+   "cal": "ent",
+   "title": "10th Annual Scott Hamilton & Friends",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "venue": "Bridgestone Arena",
+   "type": "",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-650316981f",
+   "cal": "ent",
+   "title": "Predators vs Canucks",
+   "start": "2027-01-20",
+   "end": "2027-01-20",
+   "venue": "Bridgestone Arena",
+   "type": "hockey",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-7b7f5b2eef",
+   "cal": "ent",
+   "title": "Leanne Morgan",
+   "start": "2027-01-22",
+   "end": "2027-01-22",
+   "venue": "Bridgestone Arena",
+   "type": "music",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-1054f308fa",
+   "cal": "ent",
+   "title": "Predators vs Kings",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "venue": "Bridgestone Arena",
+   "type": "hockey",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-46315bcbf9",
+   "cal": "ent",
+   "title": "Harlem Globetrotters",
+   "start": "2027-01-24",
+   "end": "2027-01-24",
+   "venue": "Bridgestone Arena",
+   "type": "",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-d353fb0677",
+   "cal": "ent",
+   "title": "Predators vs Golden Knights",
+   "start": "2027-01-26",
+   "end": "2027-01-26",
+   "venue": "Bridgestone Arena",
+   "type": "hockey",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-d8776c47e3",
+   "cal": "ent",
+   "title": "Winter Jam 2027",
+   "start": "2027-01-29",
+   "end": "2027-01-29",
+   "venue": "Bridgestone Arena",
+   "type": "music",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-6e6e8ac0d7",
+   "cal": "ent",
+   "title": "2027 Nashville Hoops Showdown: North Carolina vs Illinois",
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "venue": "Bridgestone Arena",
+   "type": "",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-43e4d3d4cc",
+   "cal": "ent",
+   "title": "Greta Van Fleet",
+   "start": "2027-02-10",
+   "end": "2027-02-10",
+   "venue": "Bridgestone Arena",
+   "type": "music",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-a2e6f0c692",
+   "cal": "ent",
+   "title": "Predators vs Ducks",
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "venue": "Bridgestone Arena",
+   "type": "hockey",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-71078d6c4e",
+   "cal": "ent",
+   "title": "Gracie Abrams",
+   "start": "2027-02-14",
+   "end": "2027-02-15",
+   "venue": "Bridgestone Arena",
+   "type": "music",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-6199c1196e",
+   "cal": "ent",
+   "title": "Predators vs Devils",
+   "start": "2027-02-16",
+   "end": "2027-02-16",
+   "venue": "Bridgestone Arena",
+   "type": "hockey",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-b5de4fe668",
+   "cal": "ent",
+   "title": "Predators vs Maple Leafs",
+   "start": "2027-02-18",
+   "end": "2027-02-18",
+   "venue": "Bridgestone Arena",
+   "type": "hockey",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-edd36300f3",
+   "cal": "ent",
+   "title": "Billy Strings",
+   "start": "2027-02-19",
+   "end": "2027-02-20",
+   "venue": "Bridgestone Arena",
+   "type": "music",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-db20b93009",
+   "cal": "ent",
+   "title": "Nickelback",
+   "start": "2027-02-21",
+   "end": "2027-02-21",
+   "venue": "Bridgestone Arena",
+   "type": "music",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-cce51bf4f9",
+   "cal": "ent",
+   "title": "Predators vs Jets",
+   "start": "2027-02-23",
+   "end": "2027-02-23",
+   "venue": "Bridgestone Arena",
+   "type": "hockey",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-c6ca8717e7",
+   "cal": "ent",
+   "title": "Predators vs Oilers",
+   "start": "2027-02-25",
+   "end": "2027-02-25",
+   "venue": "Bridgestone Arena",
+   "type": "hockey",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-75742d308c",
+   "cal": "ent",
+   "title": "TobyMac",
+   "start": "2027-02-26",
+   "end": "2027-02-26",
+   "venue": "Bridgestone Arena",
+   "type": "music",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-75842130c1",
+   "cal": "ent",
+   "title": "Predators vs Kings",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "venue": "Bridgestone Arena",
+   "type": "hockey",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-3af21d9b0c",
+   "cal": "ent",
+   "title": "Dancing with the Stars",
+   "start": "2027-02-28",
+   "end": "2027-02-28",
+   "venue": "Bridgestone Arena",
+   "type": "",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-17ee1e899f",
+   "cal": "ent",
+   "title": "Predators vs Avalanche",
+   "start": "2027-03-02",
+   "end": "2027-03-02",
+   "venue": "Bridgestone Arena",
+   "type": "hockey",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-f485bf7cef",
+   "cal": "ent",
+   "title": "Predators vs Mammoth",
+   "start": "2027-03-04",
+   "end": "2027-03-04",
+   "venue": "Bridgestone Arena",
+   "type": "hockey",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-05d220a33e",
+   "cal": "ent",
+   "title": "We Them One's Comedy Tour: Mike Epps & Deon Cole",
+   "start": "2027-03-05",
+   "end": "2027-03-05",
+   "venue": "Bridgestone Arena",
+   "type": "",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-936f998200",
+   "cal": "ent",
+   "title": "Predators vs Wild",
+   "start": "2027-03-06",
+   "end": "2027-03-06",
+   "venue": "Bridgestone Arena",
+   "type": "hockey",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-f977951bc0",
+   "cal": "ent",
+   "title": "Hans Zimmer Live: The Next Level",
+   "start": "2027-03-17",
+   "end": "2027-03-17",
+   "venue": "Bridgestone Arena",
+   "type": "music",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-7caa9cbabe",
+   "cal": "ent",
+   "title": "Def Leppard and Goo Goo Dolls",
+   "start": "2027-03-19",
+   "end": "2027-03-19",
+   "venue": "Bridgestone Arena",
+   "type": "music",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-fd1d89e996",
+   "cal": "ent",
+   "title": "Predators vs Bruins",
+   "start": "2027-03-20",
+   "end": "2027-03-20",
+   "venue": "Bridgestone Arena",
+   "type": "hockey",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-ca64ad318f",
+   "cal": "ent",
+   "title": "Predators vs Rangers",
+   "start": "2027-03-23",
+   "end": "2027-03-23",
+   "venue": "Bridgestone Arena",
+   "type": "hockey",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-ab2dd6b0e8",
+   "cal": "ent",
+   "title": "Chris Tomlin: Good Friday Nashville",
+   "start": "2027-03-26",
+   "end": "2027-03-26",
+   "venue": "Bridgestone Arena",
+   "type": "music",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-aba358394f",
+   "cal": "ent",
+   "title": "Predators vs Sabres",
+   "start": "2027-03-30",
+   "end": "2027-03-30",
+   "venue": "Bridgestone Arena",
+   "type": "hockey",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-b9403f858e",
+   "cal": "ent",
+   "title": "Predators vs Blackhawks",
+   "start": "2027-04-01",
+   "end": "2027-04-01",
+   "venue": "Bridgestone Arena",
+   "type": "hockey",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-b5c26d3aa1",
+   "cal": "ent",
+   "title": "Predators vs Flames",
+   "start": "2027-04-03",
+   "end": "2027-04-03",
+   "venue": "Bridgestone Arena",
+   "type": "hockey",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-c998c03724",
+   "cal": "ent",
+   "title": "Predators vs Kraken",
+   "start": "2027-04-06",
+   "end": "2027-04-06",
+   "venue": "Bridgestone Arena",
+   "type": "hockey",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-ef85c178b2",
+   "cal": "ent",
+   "title": "Predators vs Stars",
+   "start": "2027-04-10",
+   "end": "2027-04-10",
+   "venue": "Bridgestone Arena",
+   "type": "hockey",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-b85164bb45",
+   "cal": "ent",
+   "title": "Ali Siddiq, Mojo Brookzz & Josh Johnson",
+   "start": "2027-04-17",
+   "end": "2027-04-17",
+   "venue": "Bridgestone Arena",
+   "type": "music",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-24b1656455",
+   "cal": "ent",
+   "title": "A Perfect Circle",
+   "start": "2027-05-15",
+   "end": "2027-05-15",
+   "venue": "Bridgestone Arena",
+   "type": "music",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-b7859c602f",
+   "cal": "ent",
+   "title": "Matchbox Twenty",
+   "start": "2027-05-18",
+   "end": "2027-05-18",
+   "venue": "Bridgestone Arena",
+   "type": "music",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-5945f1311d",
+   "cal": "ent",
+   "title": "Lizzy McAlpine",
+   "start": "2027-06-16",
+   "end": "2027-06-16",
+   "venue": "Bridgestone Arena",
+   "type": "music",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-95b24e3bce",
+   "cal": "ent",
+   "title": "Megadeth",
+   "start": "2027-09-09",
+   "end": "2027-09-09",
+   "venue": "Bridgestone Arena",
+   "type": "music",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-a98e218e93",
+   "cal": "ent",
+   "title": "58th Annual GMA Dove Awards",
+   "start": "2027-10-05",
+   "end": "2027-10-05",
+   "venue": "Bridgestone Arena",
+   "type": "music",
+   "source": "bridgestone"
+  }
+ ]
+}
