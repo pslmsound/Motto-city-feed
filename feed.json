@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T01:37:29Z",
+ "generatedAt": "2026-12-02T12:00:05Z",
  "sources": [
   "bridgestone"
  ],
@@ -45,9 +45,9 @@
    "source": "bridgestone"
   },
   {
-   "id": "feed-bri-576a621ab8",
+   "id": "feed-bri-0c616e2e26",
    "cal": "ent",
-   "title": "Bad Boy Mowers Series: Men's College Basketball Doubleheader",
+   "title": "The Bad Boy Mowers Series- Nashville: Men's College Basketball Doubleheader",
    "start": "2026-12-06",
    "end": "2026-12-06",
    "venue": "Bridgestone Arena",
@@ -79,6 +79,16 @@
    "cal": "ent",
    "title": "Tommee Profitt: The Birth of a King",
    "start": "2026-12-12",
+   "end": "2026-12-12",
+   "venue": "Bridgestone Arena",
+   "type": "music",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-8b9ce49f31",
+   "cal": "ent",
+   "title": "Tommee Profitt: The Birth of a King",
+   "start": "2026-12-13",
    "end": "2026-12-13",
    "venue": "Bridgestone Arena",
    "type": "music",
@@ -95,9 +105,9 @@
    "source": "bridgestone"
   },
   {
-   "id": "feed-bri-da3e9c9353",
+   "id": "feed-bri-a7b7508701",
    "cal": "ent",
-   "title": "107.5 The River's Jingle Ball",
+   "title": "107.5 The River's Jingle Ball Presented By Capital One",
    "start": "2026-12-17",
    "end": "2026-12-17",
    "venue": "Bridgestone Arena",
@@ -105,9 +115,9 @@
    "source": "bridgestone"
   },
   {
-   "id": "feed-bri-124096df00",
+   "id": "feed-bri-ea62f7f329",
    "cal": "ent",
-   "title": "Bad Boy Mowers Series: Women's College Basketball Doubleheader",
+   "title": "The Bad Boy Mowers Series- Nashville: Women's College Basketball Doubleheader",
    "start": "2026-12-18",
    "end": "2026-12-18",
    "venue": "Bridgestone Arena",
@@ -115,13 +125,13 @@
    "source": "bridgestone"
   },
   {
-   "id": "feed-bri-b9bcc7521d",
+   "id": "feed-bri-cfa2b2bc2b",
    "cal": "ent",
-   "title": "Bad Boy Mowers Series: Auburn vs Wisconsin (basketball)",
+   "title": "The Bad Boys Mower Series- Nashville: Auburn vs. Wisconsin",
    "start": "2026-12-19",
    "end": "2026-12-19",
    "venue": "Bridgestone Arena",
-   "type": "",
+   "type": "music",
    "source": "bridgestone"
   },
   {
@@ -217,7 +227,7 @@
   {
    "id": "feed-bri-362bd46f8d",
    "cal": "ent",
-   "title": "PWHL Takeover Tour: Seattle Torrent at Vegas Vanguards",
+   "title": "PWHL TAKEOVER TOUR: SEATTLE TORRENT AT VEGAS VANGUARDS",
    "start": "2027-01-16",
    "end": "2027-01-16",
    "venue": "Bridgestone Arena",
@@ -295,9 +305,9 @@
    "source": "bridgestone"
   },
   {
-   "id": "feed-bri-6e6e8ac0d7",
+   "id": "feed-bri-371095be4b",
    "cal": "ent",
-   "title": "2027 Nashville Hoops Showdown: North Carolina vs Illinois",
+   "title": "2027 Nashville Hoops Showdown - North Carolina vs Illinois",
    "start": "2027-01-30",
    "end": "2027-01-30",
    "venue": "Bridgestone Arena",
@@ -305,9 +315,9 @@
    "source": "bridgestone"
   },
   {
-   "id": "feed-bri-43e4d3d4cc",
+   "id": "feed-bri-3c722141c5",
    "cal": "ent",
-   "title": "Greta Van Fleet",
+   "title": "Greta Van Fleet INTO THE BEGINNING WORLD TOUR",
    "start": "2027-02-10",
    "end": "2027-02-10",
    "venue": "Bridgestone Arena",
@@ -359,6 +369,16 @@
    "cal": "ent",
    "title": "Billy Strings",
    "start": "2027-02-19",
+   "end": "2027-02-19",
+   "venue": "Bridgestone Arena",
+   "type": "music",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-1f1db5b902",
+   "cal": "ent",
+   "title": "Billy Strings",
+   "start": "2027-02-20",
    "end": "2027-02-20",
    "venue": "Bridgestone Arena",
    "type": "music",
@@ -445,9 +465,9 @@
    "source": "bridgestone"
   },
   {
-   "id": "feed-bri-05d220a33e",
+   "id": "feed-bri-c7e0eb61cb",
    "cal": "ent",
-   "title": "We Them One's Comedy Tour: Mike Epps & Deon Cole",
+   "title": "We Them One's Comedy Tour hosted by Mike Epps & Deon Cole",
    "start": "2027-03-05",
    "end": "2027-03-05",
    "venue": "Bridgestone Arena",
@@ -465,9 +485,9 @@
    "source": "bridgestone"
   },
   {
-   "id": "feed-bri-f977951bc0",
+   "id": "feed-bri-04aefe935b",
    "cal": "ent",
-   "title": "Hans Zimmer Live: The Next Level",
+   "title": "Hans Zimmer Live - The Next Level",
    "start": "2027-03-17",
    "end": "2027-03-17",
    "venue": "Bridgestone Arena",
@@ -565,9 +585,19 @@
    "source": "bridgestone"
   },
   {
-   "id": "feed-bri-b85164bb45",
+   "id": "feed-bri-20a4e8207b",
    "cal": "ent",
-   "title": "Ali Siddiq, Mojo Brookzz & Josh Johnson",
+   "title": "Ricardo Arjona - Lo Que El Seco No Dijo Parte II",
+   "start": "2027-04-16",
+   "end": "2027-04-16",
+   "venue": "Bridgestone Arena",
+   "type": "music",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-12714597b2",
+   "cal": "ent",
+   "title": "Ali Siddiq, Mojo Brookzz, & Josh Johnson",
    "start": "2027-04-17",
    "end": "2027-04-17",
    "venue": "Bridgestone Arena",
