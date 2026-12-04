@@ -1,19 +1,9 @@
 {
- "generatedAt": "2026-12-03T12:00:12Z",
+ "generatedAt": "2026-12-04T11:59:08Z",
  "sources": [
   "bridgestone"
  ],
  "events": [
-  {
-   "id": "feed-bri-ae2ef5d3a4",
-   "cal": "ent",
-   "title": "Predators vs Blackhawks",
-   "start": "2026-12-03",
-   "end": "2026-12-03",
-   "venue": "Bridgestone Arena",
-   "type": "hockey",
-   "source": "bridgestone"
-  },
   {
    "id": "feed-bri-1134e5aec6",
    "cal": "ent",
