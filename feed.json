@@ -1,19 +1,9 @@
 {
- "generatedAt": "2026-12-04T11:59:08Z",
+ "generatedAt": "2026-12-05T11:59:07Z",
  "sources": [
   "bridgestone"
  ],
  "events": [
-  {
-   "id": "feed-bri-1134e5aec6",
-   "cal": "ent",
-   "title": "Los Tigres Del Norte: Los Tigres Del Mundo",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "venue": "Bridgestone Arena",
-   "type": "music",
-   "source": "bridgestone"
-  },
   {
    "id": "feed-bri-a2191f0a58",
    "cal": "ent",
@@ -585,6 +575,16 @@
    "source": "bridgestone"
   },
   {
+   "id": "feed-bri-8836775148",
+   "cal": "ent",
+   "title": "Ella Langley - The Dandelion Tour",
+   "start": "2027-05-06",
+   "end": "2027-05-07",
+   "venue": "Bridgestone Arena",
+   "type": "music",
+   "source": "bridgestone"
+  },
+  {
    "id": "feed-bri-24b1656455",
    "cal": "ent",
    "title": "A Perfect Circle",
@@ -620,6 +620,16 @@
    "title": "Megadeth",
    "start": "2027-09-09",
    "end": "2027-09-09",
+   "venue": "Bridgestone Arena",
+   "type": "music",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-8361c1ca75",
+   "cal": "ent",
+   "title": "PBR Stampede Days",
+   "start": "2027-09-24",
+   "end": "2027-09-26",
    "venue": "Bridgestone Arena",
    "type": "music",
    "source": "bridgestone"
