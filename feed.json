@@ -1,19 +1,9 @@
 {
- "generatedAt": "2026-12-05T11:59:07Z",
+ "generatedAt": "2026-12-06T11:59:35Z",
  "sources": [
   "bridgestone"
  ],
  "events": [
-  {
-   "id": "feed-bri-a2191f0a58",
-   "cal": "ent",
-   "title": "Predators vs Blue Jackets",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "venue": "Bridgestone Arena",
-   "type": "hockey",
-   "source": "bridgestone"
-  },
   {
    "id": "feed-bri-0c616e2e26",
    "cal": "ent",
