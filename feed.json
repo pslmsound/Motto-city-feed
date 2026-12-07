@@ -1,19 +1,9 @@
 {
- "generatedAt": "2026-12-06T11:59:35Z",
+ "generatedAt": "2026-12-07T11:59:22Z",
  "sources": [
   "bridgestone"
  ],
  "events": [
-  {
-   "id": "feed-bri-0c616e2e26",
-   "cal": "ent",
-   "title": "The Bad Boy Mowers Series- Nashville: Men's College Basketball Doubleheader",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "venue": "Bridgestone Arena",
-   "type": "",
-   "source": "bridgestone"
-  },
   {
    "id": "feed-bri-d2fc464638",
    "cal": "ent",
