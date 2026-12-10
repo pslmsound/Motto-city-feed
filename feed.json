@@ -1,19 +1,9 @@
 {
- "generatedAt": "2026-12-09T11:58:55Z",
+ "generatedAt": "2026-12-10T12:00:00Z",
  "sources": [
   "bridgestone"
  ],
  "events": [
-  {
-   "id": "feed-bri-d2fc464638",
-   "cal": "ent",
-   "title": "Pentatonix",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "venue": "Bridgestone Arena",
-   "type": "music",
-   "source": "bridgestone"
-  },
   {
    "id": "feed-bri-7f27b49cd5",
    "cal": "ent",
@@ -502,6 +492,16 @@
    "end": "2027-04-01",
    "venue": "Bridgestone Arena",
    "type": "hockey",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-6b66496c39",
+   "cal": "ent",
+   "title": "LITuation Tour: Boosie Badazz & Webbie",
+   "start": "2027-04-02",
+   "end": "2027-04-02",
+   "venue": "Bridgestone Arena",
+   "type": "music",
    "source": "bridgestone"
   },
   {
