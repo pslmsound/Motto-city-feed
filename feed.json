@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T12:00:00Z",
+ "generatedAt": "2026-12-11T12:00:21Z",
  "sources": [
   "bridgestone"
  ],
@@ -295,6 +295,16 @@
    "source": "bridgestone"
   },
   {
+   "id": "feed-bri-4f365fd167",
+   "cal": "ent",
+   "title": "GnashVegas Casino Night & Auction",
+   "start": "2027-02-17",
+   "end": "2027-02-17",
+   "venue": "Bridgestone Arena",
+   "type": "music",
+   "source": "bridgestone"
+  },
+  {
    "id": "feed-bri-b5de4fe668",
    "cal": "ent",
    "title": "Predators vs Maple Leafs",
@@ -525,6 +535,16 @@
    "source": "bridgestone"
   },
   {
+   "id": "feed-bri-f5e4cff83a",
+   "cal": "ent",
+   "title": "GnashVegas Casino Night & Auction",
+   "start": "2027-04-08",
+   "end": "2027-04-08",
+   "venue": "Bridgestone Arena",
+   "type": "music",
+   "source": "bridgestone"
+  },
+  {
    "id": "feed-bri-ef85c178b2",
    "cal": "ent",
    "title": "Predators vs Stars",
@@ -559,7 +579,7 @@
    "cal": "ent",
    "title": "Ella Langley - The Dandelion Tour",
    "start": "2027-05-06",
-   "end": "2027-05-07",
+   "end": "2027-05-08",
    "venue": "Bridgestone Arena",
    "type": "music",
    "source": "bridgestone"
