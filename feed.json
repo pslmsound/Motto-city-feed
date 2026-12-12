@@ -1,19 +1,9 @@
 {
- "generatedAt": "2026-12-11T12:00:21Z",
+ "generatedAt": "2026-12-12T11:58:31Z",
  "sources": [
   "bridgestone"
  ],
  "events": [
-  {
-   "id": "feed-bri-7f27b49cd5",
-   "cal": "ent",
-   "title": "Leanne Morgan",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "venue": "Bridgestone Arena",
-   "type": "music",
-   "source": "bridgestone"
-  },
   {
    "id": "feed-bri-499ad090cf",
    "cal": "ent",
