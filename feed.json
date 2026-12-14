@@ -1,19 +1,9 @@
 {
- "generatedAt": "2026-12-13T11:58:45Z",
+ "generatedAt": "2026-12-14T11:58:48Z",
  "sources": [
   "bridgestone"
  ],
  "events": [
-  {
-   "id": "feed-bri-8b9ce49f31",
-   "cal": "ent",
-   "title": "Tommee Profitt: The Birth of a King",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "venue": "Bridgestone Arena",
-   "type": "music",
-   "source": "bridgestone"
-  },
   {
    "id": "feed-bri-9d8062ddf8",
    "cal": "ent",
