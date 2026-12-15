@@ -1,7 +1,8 @@
 {
- "generatedAt": "2026-12-14T11:58:48Z",
+ "generatedAt": "2026-12-15T12:01:47Z",
  "sources": [
-  "bridgestone"
+  "bridgestone",
+  "mcc"
  ],
  "events": [
   {
@@ -105,6 +106,16 @@
    "source": "bridgestone"
   },
   {
+   "id": "feed-mcc-639918a672",
+   "cal": "conf",
+   "title": "Antiques & Garden Show of Nashville",
+   "start": "2027-01-07",
+   "end": "2027-01-10",
+   "venue": "Music City Center",
+   "type": "conf",
+   "source": "mcc"
+  },
+  {
    "id": "feed-bri-db8ef4754c",
    "cal": "ent",
    "title": "Monster Jam",
@@ -133,6 +144,16 @@
    "venue": "Bridgestone Arena",
    "type": "hockey",
    "source": "bridgestone"
+  },
+  {
+   "id": "feed-mcc-bc494ed72e",
+   "cal": "conf",
+   "title": "Marsha Blackburn Inaugural Event",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "venue": "Music City Center",
+   "type": "conf",
+   "source": "mcc"
   },
   {
    "id": "feed-bri-362bd46f8d",
@@ -165,6 +186,16 @@
    "source": "bridgestone"
   },
   {
+   "id": "feed-mcc-9bbaf24075",
+   "cal": "conf",
+   "title": "Safari Club International Annual Convention",
+   "start": "2027-01-20",
+   "end": "2027-01-23",
+   "venue": "Music City Center",
+   "type": "conf",
+   "source": "mcc"
+  },
+  {
    "id": "feed-bri-7b7f5b2eef",
    "cal": "ent",
    "title": "Leanne Morgan",
@@ -193,6 +224,16 @@
    "venue": "Bridgestone Arena",
    "type": "",
    "source": "bridgestone"
+  },
+  {
+   "id": "feed-mcc-d2ac508e27",
+   "cal": "conf",
+   "title": "Consilio Leader Summit and Sales Kickoff Meetings",
+   "start": "2027-01-26",
+   "end": "2027-01-29",
+   "venue": "Music City Center",
+   "type": "conf",
+   "source": "mcc"
   },
   {
    "id": "feed-bri-d353fb0677",
@@ -505,9 +546,9 @@
    "source": "bridgestone"
   },
   {
-   "id": "feed-bri-f5e4cff83a",
+   "id": "feed-bri-573097a22c",
    "cal": "ent",
-   "title": "GnashVegas Casino Night & Auction",
+   "title": "Nashville Predators Wine & Spirits Festival",
    "start": "2027-04-08",
    "end": "2027-04-08",
    "venue": "Bridgestone Arena",
