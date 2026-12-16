@@ -1,20 +1,10 @@
 {
- "generatedAt": "2026-12-15T12:01:47Z",
+ "generatedAt": "2026-12-16T12:00:36Z",
  "sources": [
   "bridgestone",
   "mcc"
  ],
  "events": [
-  {
-   "id": "feed-bri-9d8062ddf8",
-   "cal": "ent",
-   "title": "Predators vs Kraken",
-   "start": "2026-12-15",
-   "end": "2026-12-15",
-   "venue": "Bridgestone Arena",
-   "type": "hockey",
-   "source": "bridgestone"
-  },
   {
    "id": "feed-bri-a7b7508701",
    "cal": "ent",
