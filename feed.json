@@ -1,20 +1,10 @@
 {
- "generatedAt": "2026-12-17T11:58:35Z",
+ "generatedAt": "2026-12-18T11:58:49Z",
  "sources": [
   "bridgestone",
   "mcc"
  ],
  "events": [
-  {
-   "id": "feed-bri-a7b7508701",
-   "cal": "ent",
-   "title": "107.5 The River's Jingle Ball Presented By Capital One",
-   "start": "2026-12-17",
-   "end": "2026-12-17",
-   "venue": "Bridgestone Arena",
-   "type": "music",
-   "source": "bridgestone"
-  },
   {
    "id": "feed-bri-ea62f7f329",
    "cal": "ent",
