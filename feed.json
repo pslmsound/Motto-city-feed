@@ -1,20 +1,10 @@
 {
- "generatedAt": "2026-12-18T11:58:49Z",
+ "generatedAt": "2026-12-19T11:58:41Z",
  "sources": [
   "bridgestone",
   "mcc"
  ],
  "events": [
-  {
-   "id": "feed-bri-ea62f7f329",
-   "cal": "ent",
-   "title": "The Bad Boy Mowers Series- Nashville: Women's College Basketball Doubleheader",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "venue": "Bridgestone Arena",
-   "type": "",
-   "source": "bridgestone"
-  },
   {
    "id": "feed-bri-cfa2b2bc2b",
    "cal": "ent",
