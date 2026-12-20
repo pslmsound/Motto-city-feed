@@ -1,20 +1,10 @@
 {
- "generatedAt": "2026-12-19T11:58:41Z",
+ "generatedAt": "2026-12-20T11:58:59Z",
  "sources": [
   "bridgestone",
   "mcc"
  ],
  "events": [
-  {
-   "id": "feed-bri-cfa2b2bc2b",
-   "cal": "ent",
-   "title": "The Bad Boys Mower Series- Nashville: Auburn vs. Wisconsin",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "venue": "Bridgestone Arena",
-   "type": "music",
-   "source": "bridgestone"
-  },
   {
    "id": "feed-bri-9191cb6b6e",
    "cal": "ent",
@@ -621,6 +611,16 @@
    "title": "58th Annual GMA Dove Awards",
    "start": "2027-10-05",
    "end": "2027-10-05",
+   "venue": "Bridgestone Arena",
+   "type": "music",
+   "source": "bridgestone"
+  },
+  {
+   "id": "feed-bri-c9b9caaa2a",
+   "cal": "ent",
+   "title": "Tommee Profitt: The Birth Of A King",
+   "start": "2027-12-03",
+   "end": "2027-12-04",
    "venue": "Bridgestone Arena",
    "type": "music",
    "source": "bridgestone"
