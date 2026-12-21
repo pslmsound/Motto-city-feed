@@ -1,20 +1,10 @@
 {
- "generatedAt": "2026-12-20T11:58:59Z",
+ "generatedAt": "2026-12-21T11:58:58Z",
  "sources": [
   "bridgestone",
   "mcc"
  ],
  "events": [
-  {
-   "id": "feed-bri-9191cb6b6e",
-   "cal": "ent",
-   "title": "Sprouts Farmers Market espnW Invitational",
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "venue": "Bridgestone Arena",
-   "type": "",
-   "source": "bridgestone"
-  },
   {
    "id": "feed-bri-7d083716bc",
    "cal": "ent",
