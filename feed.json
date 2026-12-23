@@ -1,20 +1,10 @@
 {
- "generatedAt": "2026-12-22T11:59:33Z",
+ "generatedAt": "2026-12-23T11:58:41Z",
  "sources": [
   "bridgestone",
   "mcc"
  ],
  "events": [
-  {
-   "id": "feed-bri-7d083716bc",
-   "cal": "ent",
-   "title": "Predators vs Jets",
-   "start": "2026-12-22",
-   "end": "2026-12-22",
-   "venue": "Bridgestone Arena",
-   "type": "hockey",
-   "source": "bridgestone"
-  },
   {
    "id": "feed-bri-691abdd58f",
    "cal": "ent",
