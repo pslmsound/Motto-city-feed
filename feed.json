@@ -1,20 +1,10 @@
 {
- "generatedAt": "2026-12-26T11:58:41Z",
+ "generatedAt": "2026-12-27T11:59:03Z",
  "sources": [
   "bridgestone",
   "mcc"
  ],
  "events": [
-  {
-   "id": "feed-bri-691abdd58f",
-   "cal": "ent",
-   "title": "Predators vs Red Wings",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "venue": "Bridgestone Arena",
-   "type": "hockey",
-   "source": "bridgestone"
-  },
   {
    "id": "feed-bri-58e5ff6a4e",
    "cal": "ent",
