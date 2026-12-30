@@ -1,20 +1,10 @@
 {
- "generatedAt": "2026-12-29T11:58:59Z",
+ "generatedAt": "2026-12-30T11:59:08Z",
  "sources": [
   "bridgestone",
   "mcc"
  ],
  "events": [
-  {
-   "id": "feed-bri-58e5ff6a4e",
-   "cal": "ent",
-   "title": "WWE Holiday Live Tour",
-   "start": "2026-12-29",
-   "end": "2026-12-29",
-   "venue": "Bridgestone Arena",
-   "type": "",
-   "source": "bridgestone"
-  },
   {
    "id": "feed-bri-38d9eaf904",
    "cal": "ent",
