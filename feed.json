@@ -1,20 +1,10 @@
 {
- "generatedAt": "2027-01-01T11:58:50Z",
+ "generatedAt": "2027-01-02T11:59:00Z",
  "sources": [
   "bridgestone",
   "mcc"
  ],
  "events": [
-  {
-   "id": "feed-bri-38d9eaf904",
-   "cal": "ent",
-   "title": "Predators vs Panthers",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "venue": "Bridgestone Arena",
-   "type": "hockey",
-   "source": "bridgestone"
-  },
   {
    "id": "feed-bri-dc4279b2eb",
    "cal": "ent",
